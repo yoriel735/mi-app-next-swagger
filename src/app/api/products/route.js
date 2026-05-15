@@ -1,3 +1,31 @@
+/**
+ * @swagger
+ * /api/products:
+ *   get:
+ *     summary: Obtener lista de productos
+ *     description: Devuelve una lista con todos los productos disponibles.
+ *     tags:
+ *       - Products
+ *     responses:
+ *       200:
+ *         description: Lista de productos obtenida correctamente
+ *         content:
+ *           application/json:
+ *             schema:
+ *               type: array
+ *               items:
+ *                 type: object
+ *                 properties:
+ *                   id:
+ *                     type: integer
+ *                     example: 1
+ *                   name:
+ *                     type: string
+ *                     example: Laptop
+ *                   price:
+ *                     type: number
+ *                     example: 1000
+ */
 export async function GET() {
     const products = [
       { id: 1, name: "Laptop", price: 1000 },
@@ -7,4 +35,3 @@ export async function GET() {
     
     return Response.json(products, { status: 200 });
   }
-  
