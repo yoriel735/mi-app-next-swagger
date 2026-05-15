@@ -31,9 +31,9 @@ Esto iniciará un servidor en `http://localhost:3000`.
 
 ### 🔗 Endpoints disponibles
 
-- **Usuarios:** `http://localhost:3000/api/users`
-- **Productos:** `http://localhost:3000/api/products`
-- **Subir producto:** `http://localhost:3000/api/product` (requiere JSON con `name` y `price`: {"name":"producto1", "price":5.5})
+- **Usuarios:** `http://localhost:3002/api/users`
+- **Productos:** `http://localhost:3002/api/products`
+- **Subir producto:** `http://localhost:3002/api/product` (requiere JSON con `name` y `price`: {"name":"producto1", "price":5.5})
 
 ## 🌍 Despliegue
 
